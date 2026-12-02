@@ -13,6 +13,8 @@ En esta pagina de documentación, actualizare con información que vaya viendo e
 
 - UT1: SISTEMAS INFORMÁTICOS: ARQUITECTURA Y COMPONENTES.
 
+- UT2: SISTEMAS OPERATIVOS. INTRODUCCIÓN.
+
 - UT7: ELABORACIÓN DE DOCUMENTACIÓN TÉCNICA.
 
 ## Unidades del curso en la documentación del profesor
@@ -31,7 +33,7 @@ En esta pagina de documentación, actualizare con información que vaya viendo e
 | Unidad | Estado        |
 |---     |---            |
 | UT1    | Completo      |
-| UT2    | No creado     |
+| UT2    | En verificación    |
 | UT3    | No creado     |
 | UT4    | No creado     |
 | UT5    | No creado     | 

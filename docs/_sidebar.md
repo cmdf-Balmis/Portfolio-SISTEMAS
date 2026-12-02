@@ -1,6 +1,6 @@
 - [Inicio](/)
 
-- UT1 -  SISTEMAS INFORMÁTICOS: ARQUITECTURA Y COMPONENTES
+- UT1 -  SISTEMAS INFORMÁTICOS: ARQUITECTURA Y COMPONENTES**
   - 1.1 Arquitectura y Componentes
     - [Introducción al HW](ut1/introducción.md)
     - [Medidas de la información](ut1/Medidas.md)
@@ -20,7 +20,20 @@
   - 1.3 Precauciones Básicas y Montaje
     - [Precauciones básicas y montaje](ut1/PrecaucionesBasicas.md)
 
-- UT7 - ELABORACIÓN DE DOCUMENTACIÓN TÉCNICA
+- UT2 - INTRODUCCIÓN A LOS SISTEMAS OPERATIVOS**
+  - [Conceptos y evolución](/ut2/Introduccion.md)
+  - [Funciones del SO](/ut2/Funciones.md)
+  - [Tipos de sistemas operativos](/ut2/Tipos.md)
+  - [Windows vs Linux](/ut2/WindowsLinux.md)
+  - [Boot, UEFI y MBR/GPT](/ut2/ArranqueParticiones.md)
+  - [ISO y medios de instalación](/ut2/MediosInstalacion.md)
+  - [Instalar Windows](/ut2/InstalarWindows.md)
+  - [Instalar distribuciones Linux](/ut2/InstalarLinux.md)
+  - [Escritorios de Linux](/ut2/Esscritorios.md)
+  - [Copias y restauración](/ut2/BackUpRestauracion.md)
+  - [Virtualización](/ut2/Virtualizacion.md)
+  
+- UT7 - ELABORACIÓN DE DOCUMENTACIÓN TÉCNICA**
   - [7.1 Clasificación y licencias de software](ut7/licencias.md)
   - [7.2 Necesidades de software en entornos productivos](ut7/NecesidadesSoft.md)
   - [7.3 Documentación técnica y herramientas ofimáticas](ut7/ofimatica.md)
